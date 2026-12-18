@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farm Aid</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f9;font-family:system-ui;color:#111}
+.top{background:#0f3d2e;color:#fff;padding:14px 16px}.top b{font-size:20px}.top small{opacity:.8}
+.wrap{max-width:520px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:14px;padding:14px;margin:0 0 12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card h2{font-size:16px;margin:0 0 8px}.card p{font-size:14px;line-height:1.5;margin:6px 0;color:#444}
+.btn{background:#16a34a;color:#fff;border:0;padding:10px 14px;border-radius:10px;font-size:14px;width:100%;margin-top:8px}
+.btn2{background:#eef2ff;color:#111}.row{display:flex;gap:8px}.row .btn{flex:1}
+input{width:100%;padding:10px;border:1px solid #ddd;border-radius:10px;margin:6px 0;font-size:14px}
+.tag{display:inline-block;background:#dcfce7;padding:4px 8px;border-radius:20px;font-size:12px}
+</style></head><body>
+<div class="top"><b>🌱 Farm Aid</b><br><small>Smart Farming, Simplified.</small></div>
+<div class="wrap">
+<div class="card"><h2>🏢 My Office</h2><p>Good Morning, Bathandwa Zoya</p><span class="tag">✅ Farm in Good Standing</span><div class="row"><button class="btn" onclick="alert('Office opening...')">Open Office</button><button class="btn btn2" onclick="alert('Profile')">Profile</button></div></div>
+<div class="card"><h2>🐄 Livestock</h2><p><b>10</b> Cattle &nbsp; <b>8</b> Sheep &nbsp; <b>15</b> Goats</p><p>💊 Vaccination due in 5 days — 3 Cattle</p><button class="btn" onclick="alert('Livestock list')">Manage Livestock</button></div>
+<div class="card"><h2>🌦️ Weather — Cape Town</h2><p><b>19°C</b> Mostly cloudy</p><p>💧 60% rain &nbsp; 🌬️ 14 km/h</p><button class="btn btn2" onclick="alert('7-day forecast')">View Forecast</button></div>
+<div class="card"><h2>🤖 AI Assistant</h2><p>Ask about crops, livestock, or weather.</p><input id="q" placeholder="e.g. When to plant maize?"><button class="btn" onclick="document.getElementById('a').innerText='AI: For Cape Town, plant maize after good rain when soil is warm. Keep soil moist for first 2 weeks.'">Ask AI</button><p id="a"></p></div>
+<div class="card"><h2>📈 Markets</h2><p>Maize: <b>R4,210/t</b> ↑ &nbsp; Wool: <b>R162/kg</b></p><button class="btn btn2" onclick="alert('Markets')">View Markets</button></div>
+<div class="card"><h2>🌧️ Rainfall</h2><p>Today: <b>2.4mm</b> &nbsp; This week: <b>18mm</b></p></div>
+<div class="card"><h2>📦 Stock Tracker</h2><input id="item" placeholder="Item e.g. Feed"><input id="qty" placeholder="Qty e.g. 5 bags"><button class="btn" onclick="addStock()">Add Stock</button><p id="stock"></p></div>
+<div class="card"><h2>👤 Login</h2><div class="row"><button class="btn" onclick="alert('Logged in as Bathandwa')">Log In</button><button class="btn btn2" onclick="alert('Create account')">Create Account</button></div></div>
+</div>
+<script>
+function addStock(){var i=document.getElementById('item').value;var q=document.getElementById('qty').value;if(!i)return;document.getElementById('stock').innerHTML+='• '+i+' - '+q+'<br>';document.getElementById('item').value='';document.getElementById('qty').value='';}
+</script></body></html>

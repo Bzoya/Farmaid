@@ -1,0 +1,13 @@
+{
+  "name": "AgriLink SA",
+  "short_name": "AgriLink",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f7a33",
+  "theme_color": "#0f7a33",
+  "description": "Linking Farmers. Growing South Africa. Admin: Bathandwa Zoya, Komani.",
+  "icons": [
+    { "src": "https://cdn-icons-png.flaticon.com/512/2909/2909769.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://cdn-icons-png.flaticon.com/512/2909/2909769.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
